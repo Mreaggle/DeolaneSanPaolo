@@ -63,6 +63,6 @@ A interface usa localmente a fonte bitmap **Silkscreen**, sob a SIL Open Font Li
 ---
 
 <p align="center">
-  <strong>DEVELOPED &amp; POWERED-BY <a href="https://instagram.com/mreaggle">@Mreaggle</a></strong><br>
+  <strong>DEVELOPED &amp; POWERED-BY <a href="https://mreaggle.com/en">@Mreaggle</a></strong><br>
   <em>Você tem até domingo, 17:00. A próxima pista já está esfriando.</em>
 </p>

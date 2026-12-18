@@ -93,7 +93,7 @@ test('abre o prólogo e entra no primeiro caso', async ({ page }, testInfo) => {
   await expect(page.locator('.city-brief')).toBeVisible();
   await expect(page.locator('.city-brief li')).toHaveCount(0);
   await expect(page.locator('.site-credit')).toHaveText('Developed & Powered-By @Mreaggle');
-  await expect(page.getByRole('contentinfo').getByRole('link', { name: '@Mreaggle' })).toHaveAttribute('href', 'https://instagram.com/mreaggle');
+  await expect(page.getByRole('contentinfo').getByRole('link', { name: '@Mreaggle' })).toHaveAttribute('href', 'https://mreaggle.com/en');
   await page.getByRole('button', { name: 'DOSSIÊS' }).click();
   await expect(page.getByText(/ARQUIVO T\.C\.C\./)).toBeVisible();
   await expectAudioCue(page, 'DOSSIERS');

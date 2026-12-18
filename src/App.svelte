@@ -687,7 +687,7 @@
   </div>
   {#if !publisherSplashActive}
     <footer class="site-footer">
-      <div class="site-credit">Developed &amp; Powered-By <a href="https://instagram.com/mreaggle" target="_blank" rel="noopener noreferrer">@Mreaggle</a></div>
+      <div class="site-credit">Developed &amp; Powered-By <a href="https://mreaggle.com/en" target="_blank" rel="noopener noreferrer">@Mreaggle</a></div>
       <button class="support-toggle" type="button" aria-expanded={showSupport} aria-controls="support-panel" on:click={() => showSupport = !showSupport}>APOIAR</button>
     </footer>
   {/if}
