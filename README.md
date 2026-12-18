@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mreaggle.github.io/DeolaneSanPaolo/"><strong>▶ JOGUE AGORA NO SEU COMPUTADOR OU CELULAR ◀</strong></a>
+  <a href="https://mreaggle.com/DeolaneSanPaolo/"><strong>▶ JOGUE AGORA NO SEU COMPUTADOR OU CELULAR ◀</strong></a>
 </p>
 
 <p align="center">
